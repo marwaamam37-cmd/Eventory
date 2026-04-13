@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/upcomingFragment"
+        android:icon="@drawable/ic_upcoming"
+        android:title="@string/upcoming"/>
+    <item
+        android:id="@+id/finishedFragment"
+        android:icon="@drawable/ic_finished"
+        android:title="@string/finished"/>
+    <item
+        android:id="@+id/favoriteFragment"
+        android:icon="@drawable/ic_favorite"
+        android:title="@string/favorite"/>
+    <item
+        android:id="@+id/settingFragment"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/setting"/>
+</menu>

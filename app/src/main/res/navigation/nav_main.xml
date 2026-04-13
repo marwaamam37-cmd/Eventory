@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+             xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/upcomingFragment">
+
+    <fragment
+        android:id="@+id/upcomingFragment"
+        android:name="com.example.eventory.ui.Upcoming_Event"
+        android:label="@string/upcoming"
+        tools:layout="@layout/fragment_upcoming_event" />
+    <fragment
+        android:id="@+id/finishedFragment"
+        android:name="com.example.eventory.ui.Finished_Event"
+        android:label="@string/finished"
+        tools:layout="@layout/fragment_finished_event" />
+    <fragment
+        android:id="@+id/favoriteFragment"
+        android:name="com.example.eventory.ui.Favorite_Event"
+        android:label="@string/favorite"
+        tools:layout="@layout/fragment_favorite_event" />
+    <fragment
+        android:id="@+id/settingFragment"
+        android:name="com.example.eventory.ui.Setting"
+        android:label="@string/setting"
+        tools:layout="@layout/fragment_setting" />
+</navigation>
