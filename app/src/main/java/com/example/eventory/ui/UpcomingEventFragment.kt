@@ -12,7 +12,7 @@ import com.example.eventory.adapter.EventAdapter
 import com.example.eventory.data.Result
 import com.example.eventory.databinding.FragmentUpcomingEventBinding
 
-class Upcoming_Event : Fragment() {
+class UpcomingEventFragment : Fragment() {
     private var _binding: FragmentUpcomingEventBinding? = null
     private val binding get() = _binding!!
 

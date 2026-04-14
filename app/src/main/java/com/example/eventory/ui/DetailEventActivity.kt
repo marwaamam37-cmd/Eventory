@@ -14,7 +14,7 @@ import com.example.eventory.data.local.entity.EventEntity
 import com.example.eventory.data.response.ListEventsItem
 import com.example.eventory.databinding.ActivityDetailEventBinding
 
-class Detail_Event : AppCompatActivity() {
+class DetailEventActivity : AppCompatActivity() {
     private lateinit var binding: ActivityDetailEventBinding
     private val viewModel: EventViewModel by viewModels {
         ViewModelFactory.getInstance(this)

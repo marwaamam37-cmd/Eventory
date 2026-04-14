@@ -14,7 +14,7 @@
         android:theme="@style/Theme.Eventory"
         android:usesCleartextTraffic="true">
         <activity
-            android:name=".ui.Detail_Event"
+            android:name=".ui.DetailEventActivity"
             android:exported="false" />
         <activity
             android:name=".ui.MainActivity"

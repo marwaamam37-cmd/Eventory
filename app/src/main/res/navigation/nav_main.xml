@@ -7,22 +7,22 @@
 
     <fragment
         android:id="@+id/upcomingFragment"
-        android:name="com.example.eventory.ui.Upcoming_Event"
+        android:name="com.example.eventory.ui.UpcomingEventFragment"
         android:label="@string/upcoming"
         tools:layout="@layout/fragment_upcoming_event" />
     <fragment
         android:id="@+id/finishedFragment"
-        android:name="com.example.eventory.ui.Finished_Event"
+        android:name="com.example.eventory.ui.FinishedEventFragment"
         android:label="@string/finished"
         tools:layout="@layout/fragment_finished_event" />
     <fragment
         android:id="@+id/favoriteFragment"
-        android:name="com.example.eventory.ui.Favorite_Event"
+        android:name="com.example.eventory.ui.FavoriteEventFragment"
         android:label="@string/favorite"
         tools:layout="@layout/fragment_favorite_event" />
     <fragment
         android:id="@+id/settingFragment"
-        android:name="com.example.eventory.ui.Setting"
+        android:name="com.example.eventory.ui.SettingFragment"
         android:label="@string/setting"
         tools:layout="@layout/fragment_setting" />
 </navigation>

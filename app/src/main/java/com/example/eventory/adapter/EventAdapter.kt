@@ -9,7 +9,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
 import com.example.eventory.data.local.entity.EventEntity
 import com.example.eventory.databinding.ItemListEventBinding
-import com.example.eventory.ui.Detail_Event
+import com.example.eventory.ui.DetailEventActivity
 
 class EventAdapter(private val onBookmarkClick: (EventEntity) -> Unit) : ListAdapter<EventEntity, EventAdapter.MyViewHolder>(DIFF_CALLBACK) {
 
@@ -31,8 +31,8 @@ class EventAdapter(private val onBookmarkClick: (EventEntity) -> Unit) : ListAda
                 .into(binding.imgEvent)
             
             itemView.setOnClickListener {
-                val intent = Intent(itemView.context, Detail_Event::class.java)
-                intent.putExtra(Detail_Event.EXTRA_ID, event.id.toString())
+                val intent = Intent(itemView.context, DetailEventActivity::class.java)
+                intent.putExtra(DetailEventActivity.EXTRA_ID, event.id.toString())
                 itemView.context.startActivity(intent)
             }
         }

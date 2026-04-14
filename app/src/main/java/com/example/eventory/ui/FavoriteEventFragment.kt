@@ -10,7 +10,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.eventory.adapter.EventAdapter
 import com.example.eventory.databinding.FragmentFavoriteEventBinding
 
-class Favorite_Event : Fragment() {
+class FavoriteEventFragment : Fragment() {
     private var _binding: FragmentFavoriteEventBinding? = null
     private val binding get() = _binding!!
 

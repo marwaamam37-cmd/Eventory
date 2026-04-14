@@ -14,7 +14,7 @@ import com.example.eventory.adapter.EventAdapter
 import com.example.eventory.data.Result
 import com.example.eventory.databinding.FragmentFinishedEventBinding
 
-class Finished_Event : Fragment() {
+class FinishedEventFragment : Fragment() {
 
     private var _binding: FragmentFinishedEventBinding? = null
     private val binding get() = _binding!!
