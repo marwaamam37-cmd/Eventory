@@ -23,13 +23,11 @@ class EventViewModel(private val repository: EventRepository) : ViewModel() {
     fun getFinishedEvents() = repository.getEvents(0)
     fun getFavoriteEvents() = repository.getFavoriteEvents()
     fun getEventDetail(id: String) = repository.getEventDetail(id)
-    
     fun setFavoriteEvent(event: EventEntity, isFavorite: Boolean) {
         viewModelScope.launch {
             repository.setEventFavorite(event, isFavorite)
         }
     }
-    
     fun getThemeSettings(): LiveData<Boolean> {
         return repository.getThemeSetting().asLiveData()
     }
@@ -38,11 +36,9 @@ class EventViewModel(private val repository: EventRepository) : ViewModel() {
             repository.saveThemeSetting(isDarkModeActive)
         }
     }
-
     fun getReminderSettings(): LiveData<Boolean> {
         return repository.getReminderSetting().asLiveData()
     }
-
     fun saveReminderSetting(isReminderActive: Boolean) {
         viewModelScope.launch {
             repository.saveReminderSetting(isReminderActive)

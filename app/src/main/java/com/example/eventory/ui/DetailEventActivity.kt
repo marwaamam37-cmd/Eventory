@@ -21,7 +21,6 @@ class DetailEventActivity : AppCompatActivity() {
     }
     private var currentEvent: ListEventsItem? = null
     private var isFavorite: Boolean = false
-
     companion object {
         const val EXTRA_ID = "extra_id"
     }
