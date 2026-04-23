@@ -38,4 +38,14 @@ class EventViewModel(private val repository: EventRepository) : ViewModel() {
             repository.saveThemeSetting(isDarkModeActive)
         }
     }
+
+    fun getReminderSettings(): LiveData<Boolean> {
+        return repository.getReminderSetting().asLiveData()
+    }
+
+    fun saveReminderSetting(isReminderActive: Boolean) {
+        viewModelScope.launch {
+            repository.saveReminderSetting(isReminderActive)
+        }
+    }
 }

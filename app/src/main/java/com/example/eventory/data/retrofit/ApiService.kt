@@ -11,13 +11,21 @@ interface ApiService {
     suspend fun getEvents(
         @Query("active") active: Int
     ): EventResponse
+
     @GET("events")
     suspend fun searchEvents(
         @Query("active") active: Int = -1,
         @Query("q") keyword: String
     ): EventResponse
+
     @GET("events/{id}")
     suspend fun getDetailEvent(
         @Path("id") id: String
     ): DetailEventResponse
+
+    @GET("events")
+    suspend fun getDailyReminderEvent(
+        @Query("active") active: Int = -1,
+        @Query("limit") limit: Int = 1
+    ): EventResponse
 }

@@ -41,7 +41,6 @@ class EventRepository private constructor(
             eventDao.getEventsByType(if (active == 1) "active" else "finished").map { Result.Success(it) }
         emitSource(localData)
     }
-
     fun searchEvents(keyword: String): LiveData<Result<List<EventEntity>>> = liveData {
         emit(Result.Loading)
         try {
@@ -64,7 +63,6 @@ class EventRepository private constructor(
             emit(Result.Error(e.message.toString()))
         }
     }
-
     fun getEventDetail(id: String): LiveData<Result<ListEventsItem>> = liveData {
         emit(Result.Loading)
         try {
@@ -75,11 +73,9 @@ class EventRepository private constructor(
             emit(Result.Error(e.message.toString()))
         }
     }
-
     fun getFavoriteEvents(): LiveData<List<EventEntity>> {
         return eventDao.getFavoriteEvents()
     }
-
     suspend fun setEventFavorite(event: EventEntity, favoriteState: Boolean) {
         val isExist = eventDao.isEventExist(event.id)
         if (isExist) {
@@ -89,12 +85,14 @@ class EventRepository private constructor(
             eventDao.insertEvents(listOf(eventToInsert))
         }
     }
-
     fun getThemeSetting(): Flow<Boolean> = preferences.getThemeSetting()
     suspend fun saveThemeSetting(isDarkModeActive: Boolean) {
         preferences.saveThemeSetting(isDarkModeActive)
     }
-
+    fun getReminderSetting(): Flow<Boolean> = preferences.getReminderSetting()
+    suspend fun saveReminderSetting(isReminderActive: Boolean) {
+        preferences.saveReminderSetting(isReminderActive)
+    }
     companion object {
         @Volatile
         private var INSTANCE: EventRepository? = null
